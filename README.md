@@ -166,7 +166,7 @@
 
 
 
-## 🌟 Explore My GitHub Journey
+## 🌟 GitHub Journey
 
 <p align="center">
   <a href="https://github.com/Jaibalaji41?tab=repositories">
